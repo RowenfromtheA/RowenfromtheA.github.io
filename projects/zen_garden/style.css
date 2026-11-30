@@ -12,4 +12,18 @@ body{
     background-color:lightblue;
     font-family: "Oswald", sans-serif;
     font-weight: 400;
+    font-size: 1.2rem;
+    line-height: 1.6;
 }
+
+.quick-link-list img {
+    width: 25%;
+    height: 25%;
+}
+
+.card-list img {
+    width: 75%;
+    height: 75%;
+}
+
+
