@@ -26,4 +26,9 @@ body{
     height: 75%;
 }
 
-
+#branding img {
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
