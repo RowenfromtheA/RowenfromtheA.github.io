@@ -42,7 +42,7 @@ h2 {
   background: #e7eff2;
   color: #405565;
   text-align: center;
-  font-size: 13px;
+  font-size: 20px;
 }
 
 #disclaimer p {
@@ -58,7 +58,7 @@ h2 {
 #utility-nav {
   padding: 8px 5%;
   background: #0b1d2d;
-  text-align: right;
+  text-align: center;
 }
 
 #utility-nav ul,
