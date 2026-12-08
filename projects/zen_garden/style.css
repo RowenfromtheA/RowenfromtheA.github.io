@@ -90,7 +90,7 @@ h2 {
 }
 
 #main-nav {
-  background: #10243a;
+  background: lightblue;
 }
 
 #main-nav > ul {
@@ -114,7 +114,7 @@ h2 {
 }
 
 #main-nav .menu-item > a:hover {
-  background: #176b87;
+  background: black;
 }
 
 #main-nav .submenu {
@@ -326,7 +326,7 @@ h2 {
 }
 
 .quick-link-list a:hover {
-  background: #e7f3f2;
+  background: lightblue;
 }
 
 .quick-link-list img {
