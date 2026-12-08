@@ -374,8 +374,8 @@ h2 {
 
 #footer-nav {
   padding: 20px 0;
-  border-top: 1px solid #ffffff30;
-  border-bottom: 1px solid #ffffff30;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
 }
 
 #footer-nav li {
@@ -393,7 +393,7 @@ h2 {
 }
 
 #legal {
-  color: #aebec8;
+  color: red;
   font-size: 13px;
 }
 
