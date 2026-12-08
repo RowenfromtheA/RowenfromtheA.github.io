@@ -22,7 +22,7 @@ a {
 }
 
 a:hover {
-  color: #239b96;
+  color: light-blue;
 }
 
 h1, h2, h3 {
@@ -211,7 +211,7 @@ h2 {
 
 .card {
   overflow: hidden;
-  border: 1px solid #e1e8eb;
+  border: 1px solid light-blue;
   border-radius: 10px;
   background: white;
   box-shadow: 0 4px 12px #10243a0d;
@@ -238,7 +238,7 @@ h2 {
 }
 
 .card h3 a:hover {
-  color: #176b87;
+  color: light-blue;
 }
 
 .card p {
@@ -266,7 +266,7 @@ h2 {
 
 /* Events */
 #events {
-  padding: 65px max(5%, calc((100% - 1150px) / 2));
+  padding: 65px max;
   background: #e7f0f2;
 }
 
@@ -275,7 +275,7 @@ h2 {
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
   margin: 0;
-  padding: 0;
+  padding: 15px;
   list-style: none;
 }
 
