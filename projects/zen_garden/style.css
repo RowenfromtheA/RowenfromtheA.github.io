@@ -22,7 +22,7 @@ a {
 }
 
 a:hover {
-  color: light-blue;
+  color: lightblue;
 }
 
 h1, h2, h3 {
@@ -211,7 +211,7 @@ h2 {
 
 .card {
   overflow: hidden;
-  border: 1px solid light-blue;
+  border: 1px solid lightblue;
   border-radius: 10px;
   background: white;
   box-shadow: 0 4px 12px #10243a0d;
@@ -238,7 +238,7 @@ h2 {
 }
 
 .card h3 a:hover {
-  color: light-blue;
+  color: lightblue;
 }
 
 .card p {
