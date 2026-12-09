@@ -151,7 +151,7 @@ h2 {
   min-height: 570px;
   display: flex;
   align-items: center;
-  background: #10243a;
+  background: lightblue;
 }
 
 #hero .hero-image {
@@ -172,7 +172,7 @@ h2 {
 
 #hero h1 {
   color: white;
-  font-size: 48px;
+  font-size: 42px;
 }
 
 #hero .hero-text p {
@@ -185,8 +185,8 @@ h2 {
   margin-top: 15px;
   padding: 13px 25px;
   border-radius: 5px;
-  background: #f2b84b;
-  color: #10243a;
+  background: lightblue;
+  color: black;
   font-weight: 700;
 }
 
